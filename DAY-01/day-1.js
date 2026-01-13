@@ -1,3 +1,19 @@
+function submit(params) {
+    const inputs = document.getElementById("input").value
+
+    let sum = 0
+    for (let i = 1; i <= inputs; i++) {
+        if (i % 2 === 0) {
+            console.log(i);
+
+        }
+
+    }
+
+
+}
+
+
 let number = 20;
 
 for (let i = 1; i <= number; i++) {
@@ -88,3 +104,5 @@ for (let i = 1; i <= number; i++) {
     }
 
 }
+
+
